@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['human']
+
+roboflow:
+  workspace: ravindra-8pkln
+  project: cricket_player_detection-y0swy
+  version: 3
+  license: Private
+  url: https://app.roboflow.com/ravindra-8pkln/cricket_player_detection-y0swy/3
